@@ -84,7 +84,21 @@ FROM utilisateur;
 
 
 
+## 👤 Auteur
 
+* **École Normale Supérieure de Marrakech**
+  
+* **Réalisé par :** SALMA LAKHAL
+  
+* **Filière  :** CLE_INFO_S5
+  
+* **Date :**  14/12/2025
+  
+* **Encadré par :** Pr. Mohamed LACHGAR
+
+* **Module :** Bases de données
+  
+ 
 
 
 
