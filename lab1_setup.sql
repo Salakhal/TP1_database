@@ -27,4 +27,17 @@ WHERE email LIKE '%@example.com';
 SELECT COUNT(*) AS total
 FROM utilisateur;
 
+--   Aide et documentation intégrée (Commandes pour la CLI, pas SQL à proprement parler)
+-- HELP;
+-- HELP SHOW DATABASES;
 
+
+--   Nettoyage (facultatif)
+-- Supprimer la table utilisateur
+-- DROP TABLE utilisateur;
+
+-- Supprimer la base de données complète
+-- DROP DATABASE testdb;
+
+-- Quitter la CLI
+-- EXIT;
